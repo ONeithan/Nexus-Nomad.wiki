@@ -1,4 +1,4 @@
-# 🚀 Instalação, Boot Militar & Primeiro Acesso
+# 🚀 Instalação & Docker Compose Completo
 
 > **GUIA OPERACIONAL DE DEPLOYMENT, INICIALIZAÇÃO TÁTICA E PRIMEIRO PROVISIONAMENTO**
 
@@ -15,7 +15,7 @@ O **Nexus N.O.M.A.D.** foi otimizado para rodar com alta eficiência tanto em no
 | **Com IA & RAG Local** | x86_64 Hexa-Core+ (Ryzen 7 / Core i7) | 16 a 32 GB+ | 1 TB NVMe (+ GPU NVIDIA/AMD opcional) | Modelos de linguagem locais no Ollama, indexação vetorial Qdrant e Open WebUI. |
 
 > [!TIP]
-> **Aceleração Externa com GPU na Rede Local:** Se o seu servidor N.O.M.A.D. não possui placa de vídeo dedicada, você pode rodar a IA apontando para o seu computador principal (ex: PC gamer com NVIDIA RTX 5060) via rede local sem qualquer complicação. Veja o capítulo [[Inteligencia-Artificial-e-Chat]].
+> **Aceleração Externa com GPU na Rede Local:** Se o seu servidor N.O.M.A.D. não possui placa de vídeo dedicada, você pode rodar a IA apontando para o seu computador principal (ex: PC gamer com NVIDIA RTX 5060) via rede local sem qualquer complicação. Veja o capítulo [[Aceleracao-IA-com-GPU-Externa]].
 
 ---
 
@@ -130,43 +130,7 @@ Inicie os serviços em segundo plano:
 docker compose up -d
 ```
 
----
-
-## 🪖 O Boot Militar Tático (MIL-STD-810H)
-
-Ao carregar o sistema pela primeira vez no navegador (`http://SEU-IP:8080`), o N.O.M.A.D. executa sua sequência de boot militar no terminal tático:
-
-https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/boot-militar-restaurando.png
-*Figura 1: Sequência de verificação do kernel tático — checagem de integridade de hardware e banco de dados.*
-
-O console realiza automaticamente a verificação de quatro camadas de segurança:
-1. `[ 0.001024 ] BIOS MIL-STD-810H LOADED: HARDWARE SECURE ... OK`
-2. `[ 0.014290 ] INITIALIZING NVME ENCRYPTED MATRIX (/dev/nvme0n1) ... OK`
-3. `[ 0.038182 ] MOUNTING ZIM SURVIVAL CORPUS ... OK`
-4. `[ 0.051940 ] NETWORK STATUS: RADIO SILENCE / LOCAL LAN ENFORCED ... OK`
-5. `[ 0.078210 ] AUTH DATABASE: ONLINE (nomad_auth_db) ... OK`
-
-https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/boot-militar-concluido.png
-*Figura 2: Conclusão da rotina de boot militar e liberação para o primeiro acesso do operador mestre.*
-
----
-
-## 👤 Primeiro Acesso & Provisionamento do Operador Mestre
-
-1. Na tela de primeiro acesso, o sistema solicita a criação do **Operador de Campo Principal (Nível 05 // Comando-Geral)**.
-2. Defina o seu **Nome de Usuário** e crie uma **Senha de Campo Forte**.
-3. A senha é imediatamente criptografada com algoritmo de derivação `scrypt` e gravada no banco relacional MySQL.
-4. Clique em **Concluir Inicialização & Entrar no Posto de Comando**.
-5. O painel redirecionará diretamente para o Centro de Comando `/home`.
-
----
-
-## ⚡ Configuração Inicial Rápida (*Easy Setup*)
-
-Logo no primeiro acesso, clique no card **Configuração Inicial** para executar o assistente guiado de sobrevivência:
-
-1. **Escolha do Pacote da Wikipédia:**
-   * Recomendado para conexões rápidas ou discos médios: *Wikipédia em Português Completa Sem Imagens (~13.9 GB)*.
-   * Recomendado para discos grandes: *Wikipédia em Português com Todas as Imagens (~45.4 GB)*.
-2. **Pacote de Primeiros Socorros & Medicina:** Baixa automaticamente os manuais de emergência médica e cirurgia de campanha.
-3. **Ativação da Biblioteca Kiwix:** Inicializa o contêiner Kiwix e indexa os arquivos baixados sem intervenção manual.
+Acesse o sistema no navegador:
+```text
+http://localhost:8080   (ou http://IP-DO-SERVIDOR:8080)
+```

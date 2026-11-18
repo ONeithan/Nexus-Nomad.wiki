@@ -11,7 +11,7 @@ O **Nexus N.O.M.A.D.** (*Network Operations, Mapping & Autonomous Defense*) é u
 
 O sistema foi concebido para operar sob condições extremas de isolamento, garantindo que **100% dos seus serviços, inteligência artificial, acervos enciclopédicos, mapas vetoriais mundiais e ferramentas técnicas funcionem perfeitamente sem qualquer dependência da internet ou servidores em nuvem**.
 
-https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/centro-de-comando-telemetria.png
+![Centro de Comando Tático do Nexus N.O.M.A.D.](https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/centro-de-comando-telemetria.png)
 *Figura 1: Centro de Comando Tático do Nexus N.O.M.A.D. exibindo telemetria em tempo real e Pool Global de armazenamento.*
 
 ---
@@ -31,7 +31,7 @@ flowchart TD
 1. **Autonomia Radical (100% Off-Grid):** Nenhuma biblioteca externa, fonte de texto, script ou contêiner depende de chamadas à nuvem para inicializar ou funcionar.
 2. **Doutrina Militar Tática (MIL-STD-810H):** Interface rugerizada em paleta Olive Drab e Coyote Tan, com scanlines CRT opcionais, monitoramento de ciclos curtos de telemetria e botões de ação imediata.
 3. **Preservação Civilizatória:** Integração profunda com arquivos `.zim` de alta densidade via Kiwix, disponibilizando a Wikipédia completa em português, guias de sobrevivência militar, manuais médicos de pronto-socorro e acervos de engenharia.
-4. **Navegação & Cartografia Offline:** Mapas vetoriais mundiais no padrão PMTiles/Protomaps, permitindo zoom profundo e cálculo visual de rotas sem rastreamento de satélite ou dependência do Google Maps.
+4. **Navegação & Cartografia Offline:** Mapas vetoriais mundiais no padrão PMTiles/Protomaps, permitindo zoom profundo e cálculo visual de rotas sem rastreamento de satélite ou dependência de provedores proprietários.
 5. **Inteligência Artificial Local e Híbrida:** Chat nativo com RAG vetorial Qdrant para consulta em documentos offline, integrado à interface avançada Open WebUI e suporte nativo a aceleração externa com GPUs gamer (como NVIDIA RTX) pela rede local.
 6. **Ferramental 100% em Português do Brasil:** Ferramentas essenciais como IT-Tools e CyberChef contam com tradução nativa e transparente no painel.
 
@@ -43,9 +43,9 @@ O Centro de Comando é o posto unificado de controle do operador, estruturado es
 
 ### 1. Telemetria de Hardware & Pool Global de Discos
 
-O topo do painel monitora os recursos da máquina física com atualização contínua:
+O topo do painel monitora os recursos da máquina física com atualização contínua a cada 2 segundos:
 
-https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/centro-de-comando-telemetria.png
+![Análise de Hardware e Telemetria](https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/centro-de-comando-telemetria.png)
 *Figura 2: Análise de hardware — CPU, Memória RAM física real e Pool Global consolidado.*
 
 * **Monitor de Processamento (CPU):** Gráfico circular em anel exibindo a porcentagem de carga instantânea de todos os núcleos, frequência de clock atual e sensor de temperatura térmica do processador.
@@ -59,7 +59,7 @@ https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/centro-d
 
 O bloco central reúne 8 cards operacionais com acesso instantâneo aos subsistemas vitais:
 
-https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/centrais-operacao-navegacao.png
+![Centrais de Operação e Navegação](https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/centrais-operacao-navegacao.png)
 *Figura 3: Cards das centrais operacionais com status em tempo real e atalhos de configuração.*
 
 | Central Operacional | Rota | Descrição e Ações do Operador |
@@ -79,7 +79,7 @@ https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/centrais
 
 Abaixo das centrais operacionais, o operador pode personalizar sua estação de trabalho fixando seus aplicativos favoritos ou serviços de rede de terceiros:
 
-https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/modulos-fixados-e-atalhos.png
+![Módulos Fixados e Atalhos de Rede](https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/modulos-fixados-e-atalhos.png)
 *Figura 4: Aplicações favoritas fixadas e botão para inclusão de novos atalhos de rede doméstica.*
 
 * **Estrela de Favoritos:** Ao marcar a estrela em qualquer card da Central de Aplicativos, o módulo é fixado no topo do Centro de Comando para inicialização instantânea.
@@ -101,12 +101,41 @@ https://raw.githubusercontent.com/ONeithan/Nexus-Nomad/main/docs/images/modulos-
 
 ## 📚 Mapa Completo da Documentação Oficial
 
-Explore todos os manuais técnicos do sistema através dos links abaixo:
+Navegue pelos manuais especializados da Wiki na barra lateral de navegação ou através dos links temáticos abaixo:
 
-1. [[Instalacao-e-Primeiros-Passos|🚀 1. Instalação, Boot Militar & Primeiro Acesso]]: Pré-requisitos, Docker Compose, sequência de boot e operador mestre.
-2. [[Seguranca-e-Autenticacao|🛡️ 2. Segurança, Perfis & Níveis de Operador]]: Banco MySQL, senhas scrypt, Bloquear Terminal vs Deslogar e Níveis 01 a 05.
-3. [[Central-de-Aplicativos|📦 3. Central de Aplicativos, Catálogo & Guias]]: Mais de 100 apps, instalação em lote, Guias Técnicos e ferramentas em PT-BR.
-4. [[Conteudo-Offline-ZIM-Mapas-e-Educacao|📚 4. Conteúdo Offline: ZIM, Wikipédia, Kolibri & Mapas]]: Acervos Kiwix, Wikipédia completa, canais Kolibri e Protomaps.
-5. [[Discos-Armazenamento-e-Samba|💾 5. Discos, Armazenamento, Mapeamento em Lote & Downloads]]: Raio-X de discos, Samba SMB, Mapear TUDO para HD e fila .tmp.
-6. [[Inteligencia-Artificial-e-Chat|🤖 6. Inteligência Artificial, Open WebUI & Assistente Nativo]]: Status de IA, RAG vetorial Qdrant e aceleração por GPU RTX na LAN.
-7. [[Configuracoes-do-Sistema-e-Temas|⚙️ 7. Configurações do Sistema, Atualizações & Temas Táticos]]: Atualização em 3 passos, diagnóstico WAN e personalização.
+### 🛰️ Posto de Comando & Instalação
+* [[Instalacao-e-Primeiros-Passos|🚀 Instalação & Docker Compose Completo]]
+* [[Boot-Militar-e-Inicializacao|🪖 Sequência de Boot Militar & Inicialização do Kernel]]
+* [[Configuracao-Inicial-Easy-Setup|⚡ Configuração Inicial Rápida (Easy Setup)]]
+
+### 🛡️ Segurança & Operadores
+* [[Seguranca-e-Autenticacao|🔐 Segurança, Banco MySQL & Bloqueio vs Logout]]
+* [[Niveis-de-Operador-e-Permissoes|🎖️ Matriz Militar: Níveis 01 a 05 & Gestão de Contas]]
+
+### 📦 Central de Apps & Catálogo
+* [[Central-de-Aplicativos|📦 Central de Aplicativos (Supply Depot) & Instalação em Massa]]
+* [[Catalogo-e-Guias-Operacionais|📖 Catálogo Operacional: Manuais das 113 Ferramentas em PT-BR]]
+* [[Ferramentas-Traduzidas-PT-BR|🇧🇷 IT-Tools & CyberChef Nativos em Português]]
+
+### 📚 Conteúdo Offline & Mapas
+* [[Explorador-ZIM-e-Wikipedia|🏛️ Explorador ZIM: Wikipédia, Acervos Médicos & Catálogo Kiwix]]
+* [[Gerenciador-de-Conteudo-ZIM|🗄️ Gerenciador de ZIMs Local: Upload & Rescan de Discos]]
+* [[Central-Educacional-Kolibri|🎓 Central Kolibri: Khan Academy, PhET & Educação]]
+* [[Cartografia-e-Mapas-Offline|🗺️ Cartografia Protomaps: Mapa Global & Download Regional]]
+* [[Guia-Medico-e-Farmacologico|🩺 Módulo Médico: Remédios, Interações & Protocolos Clínicos]]
+
+### 💾 Armazenamento & Discos
+* [[Discos-Armazenamento-e-Samba|💾 Raio-X de Discos, Samba SMB & Acesso LAN]]
+* [[Mapeamento-de-Discos-em-Lote|⚡ Função "Mapear TUDO para este HD" & Symlinks]]
+* [[Fila-de-Downloads-e-Limpeza-TMP|📥 Fila de Downloads Ativos & Limpeza de Arquivos .tmp]]
+
+### 🤖 Inteligência Artificial
+* [[Inteligencia-Artificial-e-Chat|🤖 Assistente Nativo com RAG Vetorial & Open WebUI]]
+* [[Aceleracao-IA-com-GPU-Externa|🚀 Tutorial: Usando GPU Gamer (RTX) na LAN para Acelerar a IA]]
+
+### ⚙️ Administração do Sistema
+* [[Servidores-Remotos-Portainer-e-TrueNAS|🌐 Servidores Remotos: Portainer, TrueNAS & Deploy Externo]]
+* [[Atualizacao-do-Sistema|🔄 Atualização do Sistema em 3 Passos (100% Não-Destrutiva)]]
+* [[Temas-Interface-e-Efeito-CRT|🎨 Temas Visuais & Scanlines Táticas CRT]]
+* [[Configuracoes-Avancadas-e-Rede|📡 Configurações Avançadas, Silêncio de Rádio & Logs Dozzle]]
+* [[Benchmark-de-Hardware|⏱️ Benchmark de Hardware: Stress de CPU & Teste de Discos]]
