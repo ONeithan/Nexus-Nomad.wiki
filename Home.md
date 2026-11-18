@@ -104,38 +104,38 @@ Abaixo das centrais operacionais, o operador pode personalizar sua estação de 
 Navegue pelos manuais especializados da Wiki na barra lateral de navegação ou através dos links temáticos abaixo:
 
 ### 🛰️ Posto de Comando & Instalação
-* [[Instalacao-e-Primeiros-Passos|🚀 Instalação & Docker Compose Completo]]
-* [[Boot-Militar-e-Inicializacao|🪖 Sequência de Boot Militar & Inicialização do Kernel]]
-* [[Configuracao-Inicial-Easy-Setup|⚡ Configuração Inicial Rápida (Easy Setup)]]
+* [[🚀 Instalação & Docker Compose Completo|Instalacao-e-Primeiros-Passos]]
+* [[🪖 Sequência de Boot Militar & Inicialização do Kernel|Boot-Militar-e-Inicializacao]]
+* [[⚡ Configuração Inicial Rápida (Easy Setup)|Configuracao-Inicial-Easy-Setup]]
 
 ### 🛡️ Segurança & Operadores
-* [[Seguranca-e-Autenticacao|🔐 Segurança, Banco MySQL & Bloqueio vs Logout]]
-* [[Niveis-de-Operador-e-Permissoes|🎖️ Matriz Militar: Níveis 01 a 05 & Gestão de Contas]]
+* [[🔐 Segurança, Banco MySQL & Bloqueio vs Logout|Seguranca-e-Autenticacao]]
+* [[🎖️ Matriz Militar: Níveis 01 a 05 & Gestão de Contas|Niveis-de-Operador-e-Permissoes]]
 
 ### 📦 Central de Apps & Catálogo
-* [[Central-de-Aplicativos|📦 Central de Aplicativos (Supply Depot) & Instalação em Massa]]
-* [[Catalogo-e-Guias-Operacionais|📖 Catálogo Operacional: Manuais das 113 Ferramentas em PT-BR]]
-* [[Ferramentas-Traduzidas-PT-BR|🇧🇷 IT-Tools & CyberChef Nativos em Português]]
+* [[📦 Central de Aplicativos (Supply Depot) & Instalação em Massa|Central-de-Aplicativos]]
+* [[📖 Catálogo Operacional: Manuais das 113 Ferramentas em PT-BR|Catalogo-e-Guias-Operacionais]]
+* [[🇧🇷 IT-Tools & CyberChef Nativos em Português|Ferramentas-Traduzidas-PT-BR]]
 
 ### 📚 Conteúdo Offline & Mapas
-* [[Explorador-ZIM-e-Wikipedia|🏛️ Explorador ZIM: Wikipédia, Acervos Médicos & Catálogo Kiwix]]
-* [[Gerenciador-de-Conteudo-ZIM|🗄️ Gerenciador de ZIMs Local: Upload & Rescan de Discos]]
-* [[Central-Educacional-Kolibri|🎓 Central Kolibri: Khan Academy, PhET & Educação]]
-* [[Cartografia-e-Mapas-Offline|🗺️ Cartografia Protomaps: Mapa Global & Download Regional]]
-* [[Guia-Medico-e-Farmacologico|🩺 Módulo Médico: Remédios, Interações & Protocolos Clínicos]]
+* [[🏛️ Explorador ZIM: Wikipédia, Acervos Médicos & Catálogo Kiwix|Explorador-ZIM-e-Wikipedia]]
+* [[🗄️ Gerenciador de ZIMs Local: Upload & Rescan de Discos|Gerenciador-de-Conteudo-ZIM]]
+* [[🎓 Central Kolibri: Khan Academy, PhET & Educação|Central-Educacional-Kolibri]]
+* [[🗺️ Cartografia Protomaps: Mapa Global & Download Regional|Cartografia-e-Mapas-Offline]]
+* [[🩺 Módulo Médico: Remédios, Interações & Protocolos Clínicos|Guia-Medico-e-Farmacologico]]
 
 ### 💾 Armazenamento & Discos
-* [[Discos-Armazenamento-e-Samba|💾 Raio-X de Discos, Samba SMB & Acesso LAN]]
-* [[Mapeamento-de-Discos-em-Lote|⚡ Função "Mapear TUDO para este HD" & Symlinks]]
-* [[Fila-de-Downloads-e-Limpeza-TMP|📥 Fila de Downloads Ativos & Limpeza de Arquivos .tmp]]
+* [[💾 Raio-X de Discos, Samba SMB & Acesso LAN|Discos-Armazenamento-e-Samba]]
+* [[⚡ Função "Mapear TUDO para este HD" & Symlinks|Mapeamento-de-Discos-em-Lote]]
+* [[📥 Fila de Downloads Ativos & Limpeza de Arquivos .tmp|Fila-de-Downloads-e-Limpeza-TMP]]
 
 ### 🤖 Inteligência Artificial
-* [[Inteligencia-Artificial-e-Chat|🤖 Assistente Nativo com RAG Vetorial & Open WebUI]]
-* [[Aceleracao-IA-com-GPU-Externa|🚀 Tutorial: Usando GPU Gamer (RTX) na LAN para Acelerar a IA]]
+* [[🤖 Assistente Nativo com RAG Vetorial & Open WebUI|Inteligencia-Artificial-e-Chat]]
+* [[🚀 Tutorial: Usando GPU Gamer (RTX) na LAN para Acelerar a IA|Aceleracao-IA-com-GPU-Externa]]
 
 ### ⚙️ Administração do Sistema
-* [[Servidores-Remotos-Portainer-e-TrueNAS|🌐 Servidores Remotos: Portainer, TrueNAS & Deploy Externo]]
-* [[Atualizacao-do-Sistema|🔄 Atualização do Sistema em 3 Passos (100% Não-Destrutiva)]]
-* [[Temas-Interface-e-Efeito-CRT|🎨 Temas Visuais & Scanlines Táticas CRT]]
-* [[Configuracoes-Avancadas-e-Rede|📡 Configurações Avançadas, Silêncio de Rádio & Logs Dozzle]]
-* [[Benchmark-de-Hardware|⏱️ Benchmark de Hardware: Stress de CPU & Teste de Discos]]
+* [[🌐 Servidores Remotos: Portainer, TrueNAS & Deploy Externo|Servidores-Remotos-Portainer-e-TrueNAS]]
+* [[🔄 Atualização do Sistema em 3 Passos (100% Não-Destrutiva)|Atualizacao-do-Sistema]]
+* [[🎨 Temas Visuais & Scanlines Táticas CRT|Temas-Interface-e-Efeito-CRT]]
+* [[📡 Configurações Avançadas, Silêncio de Rádio & Logs Dozzle|Configuracoes-Avancadas-e-Rede]]
+* [[⏱️ Benchmark de Hardware: Stress de CPU & Teste de Discos|Benchmark-de-Hardware]]
